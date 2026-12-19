@@ -28,3 +28,4 @@ The Document Q&A System is an AI-powered application that allows users to ask qu
 
 ## Project Type
 AI / Machine Learning / Generative AI
+[click here to view my project](https://e9v2bu3uwulj4kkadybxqg.streamlit.app/)
